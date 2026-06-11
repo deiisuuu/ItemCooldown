@@ -1,0 +1,13 @@
+# Si vous souhaitez ne mettre aucun cooldown, n'écrivez rien dans ce fichier.
+items:
+  minecraft:stick:
+    time: 30
+    message_type: popup
+    message: "§cVous devez attendre encore {TIME}s !"
+    
+# Liste des types de messages
+# message
+# popup
+# title
+# jukebox_popup
+# action_bar    
